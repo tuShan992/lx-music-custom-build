@@ -2,7 +2,7 @@ diff --git a/build-config/build-pack.js b/build-config/build-pack.js
 index 5cc09d4..1acc96d 100644
 --- a/build-config/build-pack.js
 +++ b/build-config/build-pack.js
-@@ -109,6 +109,10 @@ const macOptions = {
+@@ -109,9 +109,13 @@ const macOptions = {
      icon: './resources/icons/icon.icns',
      category: 'public.app-category.music',
      // artifactName: '${productName}-${version}.${ext}',
@@ -10,6 +10,9 @@ index 5cc09d4..1acc96d 100644
 +    // ad-hoc 必须关硬化运行时，否则库校验会拒绝加载 Electron 预签名框架导致启动失败。
 +    identity: '-',
 +    hardenedRuntime: false,
+     extendInfo: {
+       NSLocalNetworkUsageDescription: '此应用需要访问本地网络，以连接局域网中的设备和服务。',
+     },
    },
    dmg: {
      window: {
